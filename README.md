@@ -99,6 +99,8 @@ Maquette :
 
 ## [FOOTER]
 
+Même fond et couleurs que le header
+
 ## | © 2025 FastFood Project - Tous droits réservés |
 
 🎨 Idées de style CSS
